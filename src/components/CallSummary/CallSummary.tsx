@@ -26,36 +26,35 @@ export function CallSummary() {
     setIsDrawerOpen((isOpen) => !isOpen);
   };
 
-  console.log("Summary", callData.summary);
-  const formatSummary = (summary: string) => {
-    if (!summary) return "Call Summary will be displayed here";
+  // const formatSummary = (summary: string) => {
+  //   if (!summary) return "Call Summary will be displayed here";
 
-    // Split summary by line breaks and format each line
-    const lines = summary.split("\n");
-    const formattedLines = lines.map((line, index) => {
-      // Check if the line contains a key followed by a colon
-      const colonIndex = line.indexOf(":");
-      if (colonIndex !== -1) {
-        const key = line.substring(0, colonIndex + 1);
-        const value = line.substring(colonIndex + 1);
-        return (
-          <div
-            className={`border ${index > 0 && "border-t-0"} flex`}
-            key={index}
-          >
-            <div className="font-bold p-2 break-normal border-r min-w-[100px] w-[20%]">
-              {key}
-            </div>
-            <div className="w-[80%] p-2 break-normal">{value}</div>
-          </div>
-        );
-      } else {
-        return <div key={index}>{line}</div>;
-      }
-    });
+  //   // Split summary by line breaks and format each line
+  //   const lines = summary.split("\n");
+  //   const formattedLines = lines.map((line, index) => {
+  //     // Check if the line contains a key followed by a colon
+  //     const colonIndex = line.indexOf(":");
+  //     if (colonIndex !== -1) {
+  //       const key = line.substring(0, colonIndex + 1);
+  //       const value = line.substring(colonIndex + 1);
+  //       return (
+  //         <div
+  //           className={`border ${index > 0 && "border-t-0"} flex`}
+  //           key={index}
+  //         >
+  //           <div className="font-bold p-2 break-normal border-r min-w-[100px] w-[20%]">
+  //             {key}
+  //           </div>
+  //           <div className="w-[80%] p-2 break-normal">{value}</div>
+  //         </div>
+  //       );
+  //     } else {
+  //       return <div key={index}>{line}</div>;
+  //     }
+  //   });
 
-    return <div>{formattedLines}</div>;
-  };
+  //   return <div>{formattedLines}</div>;
+  // };
   return (
     <div className="min-h-64 max-h-full h-full bg-white bordertext-gray-900 border border-gray-200 rounded-lg overflow-hidden">
       <div className="flex  text-gray-900 border-b p-2 justify-between items-center">
