@@ -1,0 +1,28 @@
+"[
+  "<b>Agent</b>: hello good morning, sir good morning sir maafi chahunga sir, call disconnect ho gaya.,timestamp:18.09,sentiment:neutral",
+  "<b>Customer:</b> tha connect ho raha hai to sir ho raha hai haan hum saraswati pooja mein hai.,timestamp:22.45,sentiment:neutral",
+  "<b>Customer:</b> theek hain, sir, hum samajh samajh gaye hain, koi baat nahi samajh gaye hain haan.,timestamp:27.19,sentiment:neutral",
+  "<b>Agent</b>: theek hain, sir, hum samajh samajh gaye hain, koi baat nahi samajh gaye hain haan.,timestamp:27.19,sentiment:positive",
+  "<b>Customer:</b> theek hain, vo batana chahunga agar,timestamp:29.91,sentiment:neutral",
+  "<b>Agent</b>: sir aapka ek by chance revert role nahi hota, to sir aapke dream 11 account mein vo wapis ho jayega ye theek hai.,timestamp:6.51,sentiment:neutral",
+  "<b>Customer:</b> main iske alava ji, sir.,timestamp:8.95,sentiment:neutral",
+  "<b>Customer:</b> purana customer hoon to maloom hai theek hai, samajh pa raha.,timestamp:12.16,sentiment:neutral",
+  "<b>Agent</b>: purana customer hoon to maloom hai theek hai, samajh pa raha.,timestamp:12.16,sentiment:neutral",
+  "<b>Agent</b>: hoon sir, iske alava sir aapko aur koi sahayata chahiye?,timestamp:15.80,sentiment:neutral",
+  "<b>Agent</b>: thank you, thank you. aapka keemti samay dene ke baad aapka din shubh ho. sir.,timestamp:19.12,sentiment:positive",
+  "<b>Agent</b>: theek hai, sir.,timestamp:21.47,sentiment:neutral",
+  "<b>Agent</b>: call disconnect kar sakte hai sir aap.,timestamp:26.88,sentiment:neutral.",
+]"
+
+
+
+Agent: hello good morning, sir good morning sir maafi chahunga sir, call disconnect ho gaya., 18.09, neutral
+Customer:  tha connect ho raha hai to sir ho raha hai haan hum saraswati pooja mein hai.
+
+const transcript=json.parse(response)
+let outputStr = ""
+transcrip.foreach((value,index)=>{
+  value.replace("timestamp:"," ")
+outputStr+=value+"\n"
+})
+

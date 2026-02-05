@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Roboto";
+  src: url("/fonts/Roboto/Roboto-Regular.ttf");
+}
+
+body {
+  background-color: #efeff4;
+  font-family: 'Roboto';
+  color: #333333;
+  font-size: 15px;
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+[type=checkbox]:checked {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg aria-hidden='true' xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 12'%3E%3Cpath stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M1 5.917 5.724 10.5 15 1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: .55em .55em;
+}
+
+/* Width */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Thumb */
+::-webkit-scrollbar-thumb {
+  background: #c2c8cc;
+}
+
+
+#transcription {
+  position: absolute;
+  background: #fff;
+  height: 70vh;
+  width: 60vw;
+  border-radius: 5px;
+}
+#ChatAgent {
+  position: fixed;
+  background: #fff;
+  height: 50vh;
+  width: 500px;
+  border-radius: 5px;
+  min-width: 500px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+
+.iplPlayers{
+  
+  /* aspect-ratio: auto 1780 / 1272; */
+
+
+
+    overflow-clip-margin: content-box;
+    overflow: clip;
+
+}
+.viewHeight{
+  height:calc(100svh - 80px)
+}
+
+.banner {
+  left: 0;
+  top: 0;
+    position: absolute;  
+  }
+
+  .uploadBtn{
+    background: radial-gradient(circle, rgb(16, 113, 158) 0%, rgba(9, 63, 84, 0.887) 100%);
+  }

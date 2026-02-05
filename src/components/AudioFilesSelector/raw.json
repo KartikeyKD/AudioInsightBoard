@@ -1,0 +1,565 @@
+{
+    "334625.mp3": {
+        "_id": "334625.mp3",
+        "file_name": "path/to/save/7a5881e7-2446-47f4-8188-f3a453eb66e9\\334625.wav",
+        "STUDENT_DETAILS": [
+            {
+                "student_name": "\tAgent: हैलो गुड इवनिंग सर, मैं दृश्य बात कर रही हूँ ड्रीम 11 से ये कॉल आपके विथड्रावल के रिगार्डिंग की गयी है क्या ये सही समय होगा आपसे बात करने का?",
+                "enrolment_no": "timestamp:20.64",
+                "password": "neutral"
+            },
+            {
+                "student_name": "\tAgent: सर अकाउन्ट सिक्योरिटी के लिए क्या मैं आपकी डेट ऑफ़ बर्थ जान सकती हूँ?",
+                "enrolment_no": "timestamp:25.20",
+                "password": "neutral"
+            },
+            {
+                "student_name": "\tCustomer: हाँ।",
+                "enrolment_no": "timestamp:29.84",
+                "password": "neutral"
+            },
+            {
+                "student_name": "\tAgent: आप उधर से आइये ना हम।",
+                "enrolment_no": "timestamp:1.67",
+                "password": "neutral"
+            },
+            {
+                "student_name": "\tCustomer: आई ऍम सॉरी सर। क्या आप रिपीट कर सकते हैं आपके डेट ऑफ़ बर्थ?",
+                "enrolment_no": "timestamp:5.51",
+                "password": "neutral"
+            },
+            {
+                "text": "\tCustomer: ओके?",
+                "timestamp": "timestamp:7.44",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: हाँ, हैलो।",
+                "timestamp": "timestamp:18.65",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: 27 फेब्रूवेरी टू थाउज़न्ड टू आई ऍम।",
+                "timestamp": "timestamp:21.88",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: सॉरी सर जो आप डेट ऑफ़ बर्थ बता रहे है वो हमारे सिस्टम से मैच नहीं हो रही है। फर्दर सर आप मेरे को अपने आधार कार्ड के लास्ट फोर डिजिट्स कन्फर्म।",
+                "timestamp": "timestamp:29.76",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: करवा सकते हैं।",
+                "timestamp": "timestamp:0.87",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: आधार कार्ड तो मैंने।",
+                "timestamp": "timestamp:2.99",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: में दिया ही नहीं था ना माँ ऍम।",
+                "timestamp": "timestamp:5.96",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: आपका आधार कार्ड यहाँ पे वेरिफ़िएड है, कोई बात नहीं सर आप अपने लास्ट डेपॉज़िट बता दीजिए आपने कितने रुपए और कब किया था?",
+                "timestamp": "timestamp:15.44",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: लास्ट डेपॉज़िट था इट वास् टू थाउज़न्ड ऐफ़ एम। मैं चेक करके बोल रहा हूँ ठीक है।",
+                "timestamp": "timestamp:21.44",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:14.96",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tAgent: हाँ, लास्ट वास् 2514 जो मेरा अभी तक बैंक अकाउन्ट में नहीं शो कर रहा है।",
+                "timestamp": "timestamp:21.81",
+                "sentiment": "frustrated"
+            },
+            {
+                "text": "\tCustomer: डेपॉज़िट आप बता सकते है की कितना अमाउंट का किया था और किस डेट से किया था।",
+                "timestamp": "timestamp:29.67",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ऍम आई गेटिंग अक्चवली सर डेपॉज़िट अमाउंट।",
+                "timestamp": "timestamp:5.66",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: अच्छा डेपॉज़िट अमाउंट एक सेकंड?",
+                "timestamp": "timestamp:8.11",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:29.96",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tAgent: हैलो येस सर अक्चवली?",
+                "timestamp": "timestamp:5.78",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: आप चलो रुकिएगा मेरा वैफै कनेक्ट कर रहा हूँ नेट पे काम नहीं कर रहा है ना आप कॉल कर रहे है इसलिए अमाउंट?",
+                "timestamp": "timestamp:12.54",
+                "sentiment": "frustrated"
+            },
+            {
+                "text": "\tCustomer: जस्ट होल्ड ऑन वेइट्।",
+                "timestamp": "timestamp:13.96",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ओके?",
+                "timestamp": "timestamp:24.54",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:14.72",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:29.99",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tAgent: हाँ, हैलो येस सर।",
+                "timestamp": "timestamp:9.12",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: लास्ट में डेपॉज़िट का था इट वास् ऑन ट्वेंटी फिफ्थ फेब्रूवेरी ₹87।",
+                "timestamp": "timestamp:15.36",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: सर सर, जैसा की मैं देख पा रही हूँ आपने एक विथड्रावल प्लेस किया था ट्वेंटी सिक्स्थ फेब्रूवेरी को ऑफ़ अमाउंट टू थाउज़न्ड ₹514 का।",
+                "timestamp": "timestamp:29.36",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: एग्ज़ैक्ट्ली हाँ, 2514।",
+                "timestamp": "timestamp:1.31",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: हमारी तरफ से सक्सेस्स्फुल्ली क्रेडिट हो चूका है हाउएवर अगर ये आपको रिसीव नहीं होता है हुआ है तो आपसे रिक्वेस्ट करूँगी की आप थ्री वर्किंग डेज़ का वेइट् कर लीजिये। थ्री वर्किंग डेज़ में आपके बैंक हॉलिडेज़ वीकेंड्स इन्क्लूड नहीं होंगे। एस पर रिकॉर्ड्स आपके थ्री वर्किंग डेज़ ट्वेंटी नाइन्थ फेब्रूवेरी को ख़तम हो रहा है।",
+                "timestamp": "timestamp:23.32",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: 19 नाइन।",
+                "timestamp": "timestamp:26.38",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: तो होता ही नहीं है इस महीने का तो जल्दी हाँ, ओके।",
+                "timestamp": "timestamp:29.84",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ओके ओके येस येस?",
+                "timestamp": "timestamp:1.27",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: सर फर्दर आपसे रिक्वेस्ट करूँगी आप ट्वेंटी नाइन्थ फेब्रूवेरी तक वेइट् करली कर।",
+                "timestamp": "timestamp:6.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: सर फर्दर आपसे रिक्वेस्ट करूँगी आप ट्वेंटी नाइन्थ फेब्रूवेरी तक वेइट् करली कर।",
+                "timestamp": "timestamp:6.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: लीजिये हो सकता है की",
+                "timestamp": "timestamp:7.71",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: सर फर्दर आपसे रिक्वेस्ट करूँगी आप ट्वेंटी नाइन्थ फेब्रूवेरी तक वेइट् करली कर।",
+                "timestamp": "timestamp:6.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: लीजिये हो सकता है की",
+                "timestamp": "timestamp:7.71",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: हो जायेगा ना?",
+                "timestamp": "timestamp:9.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: जी सर आप से हो सकता है की हो जाये। हो सकता है इस कॉल के बाद ही आपके रिसीव हो जाए। फ्री?",
+                "timestamp": "timestamp:18.52",
+                "sentiment": "positive"
+            },
+            {
+                "text": "\tCustomer: वर्किंग डेज़ के वीथिन आपको रिसीव हो जाता है। फर्दर अगर आपको रिसीव नहीं हो होता तो आप फिर से ये क्वैरी रैसे कर सकते है।",
+                "timestamp": "timestamp:24.52",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ओके शुर फॉर फर्दर कोई असिस्टेंस सर।",
+                "timestamp": "timestamp:29.02",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: सर ये कालबैक कुछ नहीं है आप लोग वो डेट ऑफ़ बर्थ बोला वो तो मैं कॅफ्यूज हो गया। इसमें कोई मैटर करता है? डेट ऑफ़ बर्थ बिकॉज़ मैंने तो वही मेरा पैन कार्ड से लिंक आया है अकाउन्ट का।",
+                "timestamp": "timestamp:10.55",
+                "sentiment": "frustrated"
+            },
+            {
+                "text": "\tCustomer: बताना चाहूंगी जो डेट ऑफ़ बर्थ आपने यहाँ मेन्शन करि है दट इस ऑफ़ ट्वेंटी थर्ड अप्रैल, 2 थाउज़न्ड थ्री।",
+                "timestamp": "timestamp:16.84",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ओके ओके हाँ।",
+                "timestamp": "timestamp:19.07",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ओके?",
+                "timestamp": "timestamp:20.96",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ओके ठीक है, पार्सल कोई इश्यू नहीं है, यही है तो मैं चेक कर लेता हूँ। अगर हो जाए तो ठीक है, आई विल वेइट् फॉर थ्री मोर डेज़।",
+                "timestamp": "timestamp:28.68",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ओके सर जी, मैं 11 को अपना कीमती समय देने के लिए धन्यवाद। आपका दिन शुभ हो।",
+                "timestamp": "timestamp:3.79",
+                "sentiment": "positive"
+            },
+            {
+                "text": "\tAgent: हाँ, थैंक यू।",
+                "timestamp": "timestamp:5.95",
+                "sentiment": "positive"
+            },
+            {
+                "text": "\tAgent: हैलो।",
+                "timestamp": "timestamp:7.67",
+                "sentiment": "neutral"
+            }
+        ],
+        "translated_text_hindi": [
+            {
+                "text": "\tAgent: hallo good evening sir, main drishya baat kar rahi hoon dream 11 se ye call aapke withdrawal ke regarding ki gayi hai kya ye sahi samay hoga aapse baat karne ka?",
+                "timestamp": "timestamp:20.64",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: sar account security ke liye kya main aapki date of birth jaan sakti hoon?",
+                "timestamp": "timestamp:25.20",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: haan ",
+                "timestamp": "timestamp:29.84",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: aap udhar se aaiye na hama ",
+                "timestamp": "timestamp:1.67",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: i m sorry sara kya aap repeat kar sakte hain aapke date of birth?",
+                "timestamp": "timestamp:5.51",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ok?",
+                "timestamp": "timestamp:7.44",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: haan, hallow ",
+                "timestamp": "timestamp:18.65",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: 27 fabruvery two thousand to i mama ",
+                "timestamp": "timestamp:21.88",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: sorry sir jo aap date of birth bata rahe hai woh hamare system se match nahi ho rahi hai further sir aap mere ko apne aadhaar card ke last four digits confirma ",
+                "timestamp": "timestamp:29.76",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: karva sakte hain ",
+                "timestamp": "timestamp:0.87",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: aadhaar card to mainne ",
+                "timestamp": "timestamp:2.99",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: mein diya hi nahi tha na maa mama ",
+                "timestamp": "timestamp:5.96",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: aapka aadhaar card yahaan pe verified hai, koi baat nahi sir aap apne lost deposit bata dijiye aapne kitne rupee or kab kiya tha?",
+                "timestamp": "timestamp:15.44",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: lost deposit tha it was two thousand if emma main check karke bol raha hoon theek hai ",
+                "timestamp": "timestamp:21.44",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:14.96",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tAgent: haan, last vas 2514 jo mera abhi tak bank account mein nahi show kar raha hai ",
+                "timestamp": "timestamp:21.81",
+                "sentiment": "frustrated"
+            },
+            {
+                "text": "\tCustomer: deposit aap bata sakte hai ki kitana amount ka kiya tha or kis date se kiya thaa ",
+                "timestamp": "timestamp:29.67",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: am i getting actually sar deposit amount ",
+                "timestamp": "timestamp:5.66",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: achchha deposit amount ek second?",
+                "timestamp": "timestamp:8.11",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:29.96",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tAgent: hello yes sir actually?",
+                "timestamp": "timestamp:5.78",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: aap chalo rukiega mera vaifai connect kar raha hoon net pe kaam nahi kar raha hai na aap call kar rahe hai isliye amount?",
+                "timestamp": "timestamp:12.54",
+                "sentiment": "frustrated"
+            },
+            {
+                "text": "\tCustomer: just hold on weight ",
+                "timestamp": "timestamp:13.96",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ok?",
+                "timestamp": "timestamp:24.54",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:14.72",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tCustomer: ",
+                "timestamp": "timestamp:29.99",
+                "sentiment": "\"you haven't provided any context or information about the customer's behavior or feedback. please provide more details.\""
+            },
+            {
+                "text": "\tAgent: haan, hallow yes sara ",
+                "timestamp": "timestamp:9.12",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: last mein deposit ka tha it was on twenty fifth fabruvery ₹87e ",
+                "timestamp": "timestamp:15.36",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: sar sar, jaisa ki main dekh pa rahi hoon aapne ek withdrawal place kiya tha twenty sixth fabruvery ko of amount to thousand ₹514 kaa ",
+                "timestamp": "timestamp:29.36",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: exactly haan, 2514e ",
+                "timestamp": "timestamp:1.31",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: hamari taraf se successfully credit ho chuka hai however agar ye aapko receive nahi hota hai hua hai to aapse request karungi ki aap three working days ka weight kar lijiye three working days mein aapke bank holidays weekends include nahi honge as per records aapke three working days twenty ninth fabruvery ko khtam ho raha hai ",
+                "timestamp": "timestamp:23.32",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: 19 naina ",
+                "timestamp": "timestamp:26.38",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: to hota hi nahi hai iss mahine ka toh jaldi haan, oke ",
+                "timestamp": "timestamp:29.84",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ok ok yes yes?",
+                "timestamp": "timestamp:1.27",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: sar further aapse request karungi aap twenty ninth fabruvery tak weight karli kara ",
+                "timestamp": "timestamp:6.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: sar further aapse request karungi aap twenty ninth fabruvery tak weight karli kara ",
+                "timestamp": "timestamp:6.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: lijiye ho sakta hai ki",
+                "timestamp": "timestamp:7.71",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: sar further aapse request karungi aap twenty ninth fabruvery tak weight karli kara ",
+                "timestamp": "timestamp:6.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: lijiye ho sakta hai ki",
+                "timestamp": "timestamp:7.71",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ho jayega na?",
+                "timestamp": "timestamp:9.59",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ji sir aap se ho sakta hai ki ho jaaye ho sakta hai is call ke baad hi aapke receive ho jaye free?",
+                "timestamp": "timestamp:18.52",
+                "sentiment": "positive"
+            },
+            {
+                "text": "\tCustomer: working days ke weathin aapko receive ho jata hai further agar aapko receive nahi ho hota to aap fir se ye quarry raise kar sakte hai ",
+                "timestamp": "timestamp:24.52",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ok sure for further koi assistance sara ",
+                "timestamp": "timestamp:29.02",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: sar ye callback kuchh nahi hai aap log vo date of birth bola woh toh main cafuse ho gayaa isamen koee matter karta hai? date of birth because maine to vahi mera pan card se link aaya hai account kaa ",
+                "timestamp": "timestamp:10.55",
+                "sentiment": "frustrated"
+            },
+            {
+                "text": "\tCustomer: batana chahungi jo date of birth aapne yahan mention kari hai that is of twenty third april, 2 thousand three ",
+                "timestamp": "timestamp:16.84",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ok ok haan ",
+                "timestamp": "timestamp:19.07",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ok?",
+                "timestamp": "timestamp:20.96",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tCustomer: ok theek hai, parcel koi issue nahi hai, yahi hai to main check kar leta hoon agar ho jaye to theek hai, i will weight for three more days ",
+                "timestamp": "timestamp:28.68",
+                "sentiment": "neutral"
+            },
+            {
+                "text": "\tAgent: ok sir ji, main 11 ko apna kimti samay dene ke liye dhanyavaad aapka din shubh ho ",
+                "timestamp": "timestamp:3.79",
+                "sentiment": "positive"
+            },
+            {
+                "text": "\tAgent: haan, thank you ",
+                "timestamp": "timestamp:5.95",
+                "sentiment": "positive"
+            },
+            {
+                "text": "\tAgent: hallow ",
+                "timestamp": "timestamp:7.67",
+                "sentiment": "neutral"
+            }
+        ],
+        "sentiment": "neutral",
+        "sentiments_agent": "positive",
+        "summary": "Customer's Problem: The customer is facing an issue with a withdrawal from his Dream 11 account. The amount of 2514 has not been credited to his bank account yet.\n\nCustomer Service Investigation: The agent verified the customer's identity by asking for his date of birth and the last four digits of his Aadhaar card. The agent also asked about the customer's last deposit amount and date. The agent confirmed that the withdrawal was placed on the 26th of February for an amount of 2514 and it has been successfully credited from their end.\n\nCustomer Service Suggestion: The agent suggested the customer to wait for three working days excluding bank holidays and weekends. The agent mentioned that the three working days would end on the 29th of February. If the amount is not received by then, the customer can raise the query again.\n\nCustomer's Sentiment: The customer seemed confused initially about the date of birth linked to his account. However, he agreed to wait for three more days for the amount to be credited. He did not express any negative sentiment and was cooperative throughout the conversation.",
+        "Recommendation": "Based on the conversation, the agent should ideally respond as follows:\n\n1. The agent should confirm the customer's identity by asking for their date of birth and last four digits of their Aadhaar card for security purposes. \n\n2. The agent should then inquire about the customer's issue, which in this case is regarding a withdrawal that has not yet shown up in the customer's bank account. \n\n3. The agent should reassure the customer that the withdrawal has been successfully credited from their end and ask the customer to wait for three working days, excluding bank holidays and weekends, for the amount to reflect in their bank account. \n\n4. If the customer still does not receive the amount after three working days, the agent should advise the customer to raise the query again. \n\n5. The agent should also clarify any confusion the customer might have regarding their date of birth linked to the account. \n\n6. Finally, the agent should thank the customer for their time and wish them a good day. \n\nIt's important for the agent to remain patient, understanding, and helpful throughout the conversation to ensure the customer's concerns are addressed and they are satisfied with the service.",
+        "Quality": {
+            "greeting_percentage": 100.0,
+            "communication_percentage": 80.0,
+            "resolution_approach_percentage": 0.0,
+            "rapport_building_percentage": 0.0,
+            "average_percentage": 45.0,
+            "greeting_percentage_sub": {
+                "Call Opening": "5",
+                "Call Closing": "5",
+                "Validation": "5"
+            },
+            "communication_percentage_sub": {
+                "Articulation": "5",
+                "Jargons": "5",
+                "Confidence": "5",
+                "Interruption": "5",
+                "Interaction Type": "Output: 0"
+            },
+            "rapport_building_percentage_sub": "0",
+            "resolution_approach_percentage_sub": {
+                "Acknowledgment": "5",
+                "Comprehend": "0",
+                "Empathy": "0",
+                "Resolution": "0"
+            }
+        },
+        "user_query": null,
+        "result_issues": {
+            "category": "Others",
+            "subcategory": "Dream11 Groups",
+            "top_category": [],
+            "top_subcategory": []
+        },
+        "average_positive_percentage": "0.0",
+        "average_mixed_percentage": "100",
+        "average_negative_percentage": "0.0",
+        "average_frustrated_percentage": "0.0",
+        "agent_positive_percentage": "100",
+        "agent_mixed_percentage": "0.0",
+        "agent_negative_percentage": "0.0",
+        "agent_frustrated_percentage": "0.0"
+    }
+}
